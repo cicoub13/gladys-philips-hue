@@ -4,6 +4,8 @@ All notable changes to the Philips Hue integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [2.2.1] - 2026-12-18
+
 ### Security
 
 - The Docker image is now based on Alpine 3.25, which fixes the BusyBox and
@@ -191,7 +193,8 @@ All notable changes to the Philips Hue integration for Gladys Assistant.
   - Light state refresh by polling.
   - Docker images for `amd64` and `arm64` (Raspberry Pi and similar).
 
-[Unreleased]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.2.0...HEAD
+[Unreleased]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.2.1...HEAD
+[2.2.1]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.2.0...v2.2.1
 [2.2.0]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.0.3...v2.1.0
 [2.0.3]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.0.2...v2.0.3
