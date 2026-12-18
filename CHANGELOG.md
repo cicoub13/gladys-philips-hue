@@ -10,6 +10,8 @@ All notable changes to the Philips Hue integration for Gladys Assistant.
   OpenSSL vulnerabilities of the previous base image.
 - The `ws` WebSocket library is updated to 8.23, which fixes a memory-exhaustion
   denial of service (GHSA-37g9-w4hg-h9qr).
+- BusyBox is upgraded in the Docker image, which fixes a heap buffer overflow
+  in `wget` (CVE-2026-124747).
 
 ## [2.2.0] - 2026-11-25
 
