@@ -4,6 +4,8 @@ All notable changes to the Philips Hue integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [2.2.2] - 2027-01-01
+
 ### Security
 
 - The `ws` WebSocket library is updated to 8.23.4, which fixes two denial of
@@ -198,7 +200,8 @@ All notable changes to the Philips Hue integration for Gladys Assistant.
   - Light state refresh by polling.
   - Docker images for `amd64` and `arm64` (Raspberry Pi and similar).
 
-[Unreleased]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.2.1...HEAD
+[Unreleased]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.2.2...HEAD
+[2.2.2]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.2.1...v2.2.2
 [2.2.1]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.2.0...v2.2.1
 [2.2.0]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.1.0...v2.2.0
 [2.1.0]: https://github.com/cicoub13/gladys-philips-hue/compare/v2.0.3...v2.1.0
